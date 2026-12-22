@@ -1,0 +1,11 @@
+# recordings, pilot data and secrets stay out of git
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.ogg
+*.flac
+*.db
+*.csv
+.env
+.ipynb_checkpoints/
