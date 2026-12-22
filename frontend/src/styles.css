@@ -1,0 +1,123 @@
+/* Exam-hall materials: white answer paper on a cool desk, blue ink, graphite, a red pen and a yellow highlighter. */
+:root {
+  --desk: #dfe6ec; --paper: #fff; --ink: #1c2b4a; --blue: #23408e; --graphite: #5d6675; --red: #b81d2c; --marker: #ffec8a; --rule: #b9c4d0;
+  color: var(--ink); background: var(--desk);
+  font: 400 1.0625rem/1.5 Mukta, "Noto Sans Devanagari", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, p, ul, ol { margin: 0; }
+h1 { font-size: 2rem; line-height: 1.15; font-weight: 600; }
+h2 { font-size: 1.3rem; font-weight: 600; }
+a { color: var(--blue); }
+input, select, textarea, button, .button { font: inherit; color: inherit; border: 1px solid var(--graphite); border-radius: 3px; background: var(--paper); padding: .45rem .7rem; min-height: 2.75rem; }
+input, select, textarea { width: 100%; }
+textarea { resize: vertical; line-height: 1.55; }
+button, .button { cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+button:hover:not(:disabled), .button:hover { border-color: var(--blue); color: var(--blue); }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; padding-inline: 1.2rem; }
+.primary:hover:not(:disabled) { background: var(--ink); color: #fff; }
+.link { border: 0; background: none; color: var(--blue); text-decoration: underline; text-underline-offset: 3px; padding: .25rem 0; min-height: 2rem; }
+.link.danger { color: var(--red); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.plain { list-style: none; padding: 0; }
+label { display: block; font-weight: 600; }
+label input, label select { font-weight: 400; margin-top: .15rem; }
+.error { color: var(--red); font-weight: 600; }
+.note { color: var(--blue); font-weight: 600; }
+.stack { display: grid; gap: 1rem; }
+.row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+.row label { flex: 1 1 11rem; }
+.row .narrow { flex: 0 1 8rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+
+.bar { background: var(--blue); color: #fff; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 1.5rem; padding: .35rem clamp(1rem, 3vw, 2rem); }
+.bar a, .bar .link { color: #fff; }
+.bar .brand { font-weight: 600; font-size: 1.15rem; text-decoration: none; }
+.bar nav { display: flex; gap: 1.25rem; align-items: center; }
+.bar :focus-visible { outline-color: #fff; }
+
+.login { max-width: 27rem; margin: 0 auto; padding: 12vh 1.25rem 3rem; display: grid; gap: 1.25rem; }
+.login h1 { font: 400 2.9rem/1.12 "Tiro Devanagari Hindi", serif; }
+.page { max-width: 56rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; display: grid; gap: 1.5rem; }
+.page section { display: grid; gap: 1rem; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.panel { background: var(--paper); padding: 1.25rem; border-top: 3px solid var(--blue); }
+fieldset { border: 0; padding: 0; margin: 0; }
+legend { padding: 0 0 .5rem; }
+.mix { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .75rem; }
+.papers { list-style: none; padding: 0; background: var(--paper); }
+.papers li { display: grid; grid-template-columns: 1fr auto auto; gap: 1.25rem; align-items: center; padding: .8rem 1.25rem; border-bottom: 1px solid var(--rule); }
+.papers a { text-decoration: none; color: inherit; display: grid; }
+.papers strong { font: 400 1.3rem/1.35 "Tiro Devanagari Hindi", serif; color: var(--blue); }
+.papers a:hover strong { text-decoration: underline; }
+.papers strong:lang(mr) { font-family: "Tiro Devanagari Marathi", serif; }
+.tally { text-align: right; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--paper); }
+th, td { text-align: left; padding: .5rem .8rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+
+.work { display: grid; grid-template-columns: minmax(21rem, 27rem) minmax(0, 46rem); justify-content: center; gap: 2rem; padding: 1.5rem clamp(1rem, 3vw, 2rem) 4rem; align-items: start; }
+.desk { display: grid; gap: 1rem; justify-items: start; }
+.desk > * { width: 100%; }
+.desk > .link { width: auto; }
+.desk section:not(.mic) { display: grid; gap: 1rem; }
+.mic { display: grid; grid-template-columns: auto 1fr; gap: 1.1rem; align-items: center; min-height: 6.5rem; }
+.mic strong { font-size: 1.2rem; line-height: 1.3; font-weight: 600; }
+.mic p { color: var(--graphite); line-height: 1.4; }
+.record { width: 5.25rem; height: 5.25rem; border-radius: 50%; padding: 0; border: 0; background: var(--red); color: #fff; box-shadow: 0 0 0 calc(var(--level) * 1rem) rgb(184 29 44 / .25); transition: box-shadow .1s linear; }
+.record:hover:not(:disabled) { color: #fff; background: #97131f; }
+.record svg { width: 2.4rem; fill: currentColor; }
+details textarea { margin: .4rem 0; }
+summary { cursor: pointer; color: var(--blue); }
+.review { display: grid; gap: .9rem; }
+.trio { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+.trio .f-type { grid-column: 1 / -1; }
+.field { display: grid; gap: .25rem; align-content: start; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.say { min-height: 2rem; padding: 0 .55rem; font-size: .95rem; border-color: var(--rule); white-space: nowrap; }
+.say.on { background: var(--red); border-color: var(--red); color: #fff; }
+.check { background: var(--marker); box-shadow: 0 0 0 .45rem var(--marker); }
+.why { line-height: 1.35; }
+.summary .why { background: var(--marker); padding: .1rem .5rem; justify-self: start; }
+.choices { display: grid; gap: .4rem; justify-items: start; }
+.choices > div { display: flex; gap: .5rem; width: 100%; align-items: center; }
+.choices input { min-width: 0; }
+.letter { flex: none; width: 2.75rem; border-radius: 50%; padding: 0; }
+[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+[aria-pressed="true"]:hover:not(:disabled) { color: #fff; }
+.tf { display: flex; gap: .5rem; }
+
+.side { display: grid; gap: 1.25rem; min-width: 0; }
+.summary { display: grid; gap: .5rem; }
+.summary ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.summary .ok { color: var(--blue); font-weight: 600; }
+.sheet { background: var(--paper); padding: clamp(1.25rem, 5vw, 3rem) clamp(1rem, 5vw, 3rem) 4rem; font: 400 1.15rem/1.6 "Tiro Devanagari Hindi", serif; min-height: 32rem; overflow-wrap: anywhere; }
+.sheet:lang(mr) { font-family: "Tiro Devanagari Marathi", serif; }
+.sheet > header { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: .6rem; margin-bottom: 1.25rem; }
+.sheet h2 { font: inherit; font-size: 1.6rem; line-height: 1.3; }
+.sheet > header p { display: flex; justify-content: space-between; gap: 1rem; }
+.blank { color: var(--graphite); text-align: center; padding-top: 5rem; }
+.items { list-style: none; padding: 0; display: grid; gap: 1.1rem; }
+.items li { display: grid; grid-template-columns: 2.2rem 1fr auto; gap: 0 .5rem; }
+.items .marks { font-variant-numeric: tabular-nums; }
+.opts { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0 1.5rem; }
+.items .opts li { display: block; }
+.pairs { width: auto; min-width: 60%; }
+.pairs td { border: 1px solid var(--ink); padding: .2rem .8rem; }
+.ans { color: var(--blue); }
+.pencil { color: var(--graphite); border-left: 3px solid var(--graphite); margin-left: -1rem; padding-left: calc(1rem - 3px); }
+.pencil .ans { color: inherit; }
+.pencil .pairs td { border-color: var(--rule); }
+.tools { grid-column: 2; display: flex; gap: 1.25rem; font: 400 1rem Mukta, sans-serif; }
+
+@media (min-width: 900px) { .desk { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; padding: .5rem; margin: -.5rem; } }
+@media (max-width: 899px) { .work { grid-template-columns: minmax(0, 1fr); } .papers li { grid-template-columns: 1fr auto; } .papers li .danger { justify-self: start; } }
+@media (prefers-reduced-motion: reduce) { .record { transition: none; } }
+@media print {
+  :root { background: none; }
+  .bar, .desk, .summary, .tools, .ans, .pencil, .side > form { display: none !important; }
+  .work { display: block; padding: 0; } .sheet { padding: 0; color: #000; } .items li { break-inside: avoid; }
+}
